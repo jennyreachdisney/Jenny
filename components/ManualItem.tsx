@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ManualEntry } from '../types';
+import { ManualEntry } from '../types.ts';
 import { Check, Plus, Trash2, Award, Sparkles, Edit2, MessageCircle, Save, X, CornerDownRight } from 'lucide-react';
 
 interface ManualItemProps {

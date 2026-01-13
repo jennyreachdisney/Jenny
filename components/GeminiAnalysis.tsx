@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { ManualEntry, AnalysisResult } from '../types';
-import { analyzeManualEntries } from '../services/geminiService';
+import { ManualEntry, AnalysisResult } from '../types.ts';
+import { analyzeManualEntries } from '../services/geminiService.ts';
 import { BrainCircuit, Loader2, X, Quote } from 'lucide-react';
 
 interface GeminiAnalysisProps {

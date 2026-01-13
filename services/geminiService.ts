@@ -1,12 +1,13 @@
 import { GoogleGenAI, Type } from "@google/genai";
-import { ManualEntry, AnalysisResult } from "../types.ts";
-
-const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
+import { ManualEntry, AnalysisResult } from "../types";
 
 export const analyzeManualEntries = async (entries: ManualEntry[]): Promise<AnalysisResult> => {
   if (entries.length === 0) {
     throw new Error("분석할 데이터가 없습니다.");
   }
+
+  // 인스턴스를 함수 내에서 생성하여 process.env 접근 시점의 에러를 방지합니다.
+  const ai = new GoogleGenAI({ apiKey: process.env.API_KEY || "" });
 
   const confirmedEntries = entries.filter(e => e.usageCount >= 3).map(e => e.content);
   const wipEntries = entries.filter(e => e.usageCount < 3).map(e => e.content);

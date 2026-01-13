@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
-import { ManualEntry, Comment } from './types.ts';
-import { ManualItem } from './components/ManualItem.tsx';
-import { GeminiAnalysis } from './components/GeminiAnalysis.tsx';
+import { ManualEntry, Comment } from './types';
+import { ManualItem } from './components/ManualItem';
+import { GeminiAnalysis } from './components/GeminiAnalysis';
 import { BookOpen, Plus, Search, Filter } from 'lucide-react';
 
 const STORAGE_KEY = 'my-manual-entries';
